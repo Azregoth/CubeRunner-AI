@@ -1,0 +1,479 @@
+{
+    "CubeRunner": {
+        "checkpoints": [
+            {
+                "steps": 99950,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-99950.onnx",
+                "reward": 2.7908546924591064,
+                "creation_time": 1772124551.1933095,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-99950.pt"
+                ]
+            },
+            {
+                "steps": 199943,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-199943.onnx",
+                "reward": null,
+                "creation_time": 1772124694.3558116,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-199943.pt"
+                ]
+            },
+            {
+                "steps": 299960,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-299960.onnx",
+                "reward": null,
+                "creation_time": 1772124836.0858266,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-299960.pt"
+                ]
+            },
+            {
+                "steps": 399958,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-399958.onnx",
+                "reward": 149.85799050331116,
+                "creation_time": 1772124979.277791,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-399958.pt"
+                ]
+            },
+            {
+                "steps": 499955,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-499955.onnx",
+                "reward": 98.44260823726654,
+                "creation_time": 1772125124.0563862,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-499955.pt"
+                ]
+            },
+            {
+                "steps": 599944,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-599944.onnx",
+                "reward": 93.0063379406929,
+                "creation_time": 1772125268.2226446,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-599944.pt"
+                ]
+            },
+            {
+                "steps": 699998,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-699998.onnx",
+                "reward": 35.7707554101944,
+                "creation_time": 1772125416.4468777,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-699998.pt"
+                ]
+            },
+            {
+                "steps": 799936,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-799936.onnx",
+                "reward": 149.94548958539963,
+                "creation_time": 1772125584.1666956,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-799936.pt"
+                ]
+            },
+            {
+                "steps": 899990,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-899990.onnx",
+                "reward": 63.4463959534963,
+                "creation_time": 1772125730.8162243,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-899990.pt"
+                ]
+            },
+            {
+                "steps": 999977,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-999977.onnx",
+                "reward": 21.495412349700928,
+                "creation_time": 1772125872.443777,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-999977.pt"
+                ]
+            },
+            {
+                "steps": 1099997,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-1099997.onnx",
+                "reward": null,
+                "creation_time": 1772126011.9688098,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-1099997.pt"
+                ]
+            },
+            {
+                "steps": 1199956,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-1199956.onnx",
+                "reward": 61.839722871780396,
+                "creation_time": 1772126186.962587,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-1199956.pt"
+                ]
+            },
+            {
+                "steps": 1299958,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-1299958.onnx",
+                "reward": 18.522646009922028,
+                "creation_time": 1772126350.3774323,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-1299958.pt"
+                ]
+            },
+            {
+                "steps": 1399976,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-1399976.onnx",
+                "reward": 35.72800171375275,
+                "creation_time": 1772126490.903984,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-1399976.pt"
+                ]
+            },
+            {
+                "steps": 1499974,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-1499974.onnx",
+                "reward": 75.61248356103897,
+                "creation_time": 1772126626.5825183,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-1499974.pt"
+                ]
+            },
+            {
+                "steps": 1599954,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-1599954.onnx",
+                "reward": 39.813585221767426,
+                "creation_time": 1772126758.0259144,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-1599954.pt"
+                ]
+            },
+            {
+                "steps": 1699949,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-1699949.onnx",
+                "reward": null,
+                "creation_time": 1772126889.1412292,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-1699949.pt"
+                ]
+            },
+            {
+                "steps": 1799951,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-1799951.onnx",
+                "reward": null,
+                "creation_time": 1772127021.0481405,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-1799951.pt"
+                ]
+            },
+            {
+                "steps": 1899957,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-1899957.onnx",
+                "reward": 92.87612402439117,
+                "creation_time": 1772127156.1445699,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-1899957.pt"
+                ]
+            },
+            {
+                "steps": 1999955,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-1999955.onnx",
+                "reward": 111.88615477085114,
+                "creation_time": 1772127291.7688944,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-1999955.pt"
+                ]
+            },
+            {
+                "steps": 2099950,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-2099950.onnx",
+                "reward": 149.8476563692093,
+                "creation_time": 1772127421.6196253,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-2099950.pt"
+                ]
+            },
+            {
+                "steps": 2199950,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-2199950.onnx",
+                "reward": null,
+                "creation_time": 1772127551.2378976,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-2199950.pt"
+                ]
+            },
+            {
+                "steps": 2299976,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-2299976.onnx",
+                "reward": 100.80322221914928,
+                "creation_time": 1772127678.946732,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-2299976.pt"
+                ]
+            },
+            {
+                "steps": 2399953,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-2399953.onnx",
+                "reward": 100.83561170101166,
+                "creation_time": 1772127808.1474607,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-2399953.pt"
+                ]
+            },
+            {
+                "steps": 2499966,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-2499966.onnx",
+                "reward": null,
+                "creation_time": 1772127937.519674,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-2499966.pt"
+                ]
+            },
+            {
+                "steps": 2599945,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-2599945.onnx",
+                "reward": 112.2328690290451,
+                "creation_time": 1772128064.9598455,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-2599945.pt"
+                ]
+            },
+            {
+                "steps": 2699982,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-2699982.onnx",
+                "reward": 149.88719856739044,
+                "creation_time": 1772128198.8817549,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-2699982.pt"
+                ]
+            },
+            {
+                "steps": 2799969,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-2799969.onnx",
+                "reward": 77.2471364736557,
+                "creation_time": 1772128329.2028232,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-2799969.pt"
+                ]
+            },
+            {
+                "steps": 2899949,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-2899949.onnx",
+                "reward": null,
+                "creation_time": 1772128458.9377315,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-2899949.pt"
+                ]
+            },
+            {
+                "steps": 2999977,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-2999977.onnx",
+                "reward": 149.97464162111282,
+                "creation_time": 1772128585.5390644,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-2999977.pt"
+                ]
+            },
+            {
+                "steps": 3099943,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-3099943.onnx",
+                "reward": 125.34156312942505,
+                "creation_time": 1772128714.4439118,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-3099943.pt"
+                ]
+            },
+            {
+                "steps": 3199951,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-3199951.onnx",
+                "reward": 149.9147129058838,
+                "creation_time": 1772128842.9036822,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-3199951.pt"
+                ]
+            },
+            {
+                "steps": 3299969,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-3299969.onnx",
+                "reward": null,
+                "creation_time": 1772128971.338763,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-3299969.pt"
+                ]
+            },
+            {
+                "steps": 3399995,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-3399995.onnx",
+                "reward": 93.36688873171806,
+                "creation_time": 1772129097.9562724,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-3399995.pt"
+                ]
+            },
+            {
+                "steps": 3499943,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-3499943.onnx",
+                "reward": 84.61801192164421,
+                "creation_time": 1772129226.4207747,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-3499943.pt"
+                ]
+            },
+            {
+                "steps": 3599964,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-3599964.onnx",
+                "reward": 149.90515339374542,
+                "creation_time": 1772129354.9377563,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-3599964.pt"
+                ]
+            },
+            {
+                "steps": 3699942,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-3699942.onnx",
+                "reward": 149.9600510597229,
+                "creation_time": 1772129483.9711413,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-3699942.pt"
+                ]
+            },
+            {
+                "steps": 3799984,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-3799984.onnx",
+                "reward": 2.703612804412842,
+                "creation_time": 1772131176.4620023,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-3799984.pt"
+                ]
+            },
+            {
+                "steps": 3899968,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-3899968.onnx",
+                "reward": null,
+                "creation_time": 1772131315.8700979,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-3899968.pt"
+                ]
+            },
+            {
+                "steps": 3999945,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-3999945.onnx",
+                "reward": null,
+                "creation_time": 1772131447.8151593,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-3999945.pt"
+                ]
+            },
+            {
+                "steps": 4099974,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-4099974.onnx",
+                "reward": null,
+                "creation_time": 1772131587.1997025,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-4099974.pt"
+                ]
+            },
+            {
+                "steps": 4199967,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-4199967.onnx",
+                "reward": 88.57892787456512,
+                "creation_time": 1772131724.6892438,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-4199967.pt"
+                ]
+            },
+            {
+                "steps": 4299983,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-4299983.onnx",
+                "reward": 39.00779044628143,
+                "creation_time": 1772131866.6577055,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-4299983.pt"
+                ]
+            },
+            {
+                "steps": 4399947,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-4399947.onnx",
+                "reward": 149.86281144618988,
+                "creation_time": 1772132005.4416645,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-4399947.pt"
+                ]
+            },
+            {
+                "steps": 4499944,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-4499944.onnx",
+                "reward": 127.86293692588806,
+                "creation_time": 1772132139.673739,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-4499944.pt"
+                ]
+            },
+            {
+                "steps": 4599938,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-4599938.onnx",
+                "reward": 65.38024421532948,
+                "creation_time": 1772132277.0965707,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-4599938.pt"
+                ]
+            },
+            {
+                "steps": 4699956,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-4699956.onnx",
+                "reward": null,
+                "creation_time": 1772132412.1418831,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-4699956.pt"
+                ]
+            },
+            {
+                "steps": 4799962,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-4799962.onnx",
+                "reward": null,
+                "creation_time": 1772132550.6366456,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-4799962.pt"
+                ]
+            },
+            {
+                "steps": 4899967,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-4899967.onnx",
+                "reward": 149.97946619987488,
+                "creation_time": 1772132683.142868,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-4899967.pt"
+                ]
+            },
+            {
+                "steps": 4999937,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-4999937.onnx",
+                "reward": 109.68084375063579,
+                "creation_time": 1772132816.293797,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-4999937.pt"
+                ]
+            },
+            {
+                "steps": 5000001,
+                "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-5000001.onnx",
+                "reward": 109.68084375063579,
+                "creation_time": 1772132816.3692734,
+                "auxillary_file_paths": [
+                    "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-5000001.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 5000001,
+            "file_path": "results\\Geometry_TheTrueRun_V2\\CubeRunner.onnx",
+            "reward": 109.68084375063579,
+            "creation_time": 1772132816.3692734,
+            "auxillary_file_paths": [
+                "results\\Geometry_TheTrueRun_V2\\CubeRunner\\CubeRunner-5000001.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.2.2+cu121"
+    }
+}
